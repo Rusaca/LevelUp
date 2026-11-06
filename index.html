@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es" data-bs-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Level Up: encuentra tu equipo, conecta con amigos y comparte tus juegos favoritos.">
+  <title>Inicio · Level Up</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/interfaz.js" defer></script>
+</head>
+
+<body class="inicio">
+  <a href="#contenido-principal" class="enlace-salto btn btn-primary">Saltar al contenido</a>
+  <header class="cabecera">
+    <a class="marca" href="index.html" aria-label="Level Up, inicio"><img src="assets/logotipo-inicio.png"
+        alt="Level Up" width="177" height="59"></a>
+    <button class="btn boton-superficie boton-menu" type="button" aria-expanded="false"
+      aria-controls="menu-principal">Menú</button>
+    <nav class="menu-principal" id="menu-principal" aria-label="Navegación principal">
+      <ul>
+        <li><a class="btn btn-primary" href="index.html" aria-current="page">Inicio</a></li>
+        <li><a class="btn boton-superficie" href="grupos.html">Buscar grupos</a></li>
+        <li><a class="btn boton-superficie" href="social.html">Social</a></li>
+        <li><a class="btn boton-superficie" href="foros.html">Foros</a></li>
+        <li><a class="btn boton-superficie" href="acceso.html">Mi perfil</a></li>
+      </ul>
+      <button class="btn boton-superficie boton-tema" type="button" aria-pressed="false">Modo claro</button>
+    </nav>
+  </header>
+  <main class="pagina" id="contenido-principal" tabindex="-1">
+    <section class="portada" aria-labelledby="portada-title">
+      <header class="texto-portada">
+        <p class="etiqueta">LEVELUP · JUEGA EN COMPAÑÍA</p>
+        <h1 id="portada-title">Encuentra grupos para jugar con otras miles de personas</h1>
+        <a class="btn btn-primary" href="grupos.html">Buscar grupos</a>
+      </header>
+      <figure class="ilustracion-portada">
+        <p class="etiqueta">TU PRÓXIMA PARTIDA EMPIEZA AQUÍ</p>
+        <img src="assets/mando-rojo-level-up.png" alt="Mando rojo" width="352" height="352">
+        <figcaption>Juega. Conecta. Repite.</figcaption>
+      </figure>
+    </section>
+    <h2 id="ventajas-title">Para qué sirve Level Up</h2>
+    <section class="ventajas" aria-labelledby="ventajas-title">
+      <article class="tarjeta">
+        <p class="numero-ventaja">01</p>
+        <h3>Encontrar tu equipo ideal</h3><a class="btn boton-superficie" href="grupos.html">Encontrar equipo</a>
+      </article>
+      <article class="tarjeta">
+        <p class="numero-ventaja">02</p>
+        <h3>Chatea sobre tu juego favorito</h3><a class="btn boton-superficie" href="foros.html">Explorar foros</a>
+      </article>
+      <article class="tarjeta">
+        <p class="numero-ventaja">03</p>
+        <h3>Encuentra y sigue hablando con amigos</h3><a class="btn boton-superficie" href="social.html">Ver mi
+          comunidad</a>
+      </article>
+    </section>
+  </main>
+
+</body>
+
+</html>

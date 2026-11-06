@@ -1,0 +1,35 @@
+dialog {
+  width: 520px;
+  max-width: calc(100% - 32px);
+  border: 1px solid var(--bs-border-color);
+  border-radius: 16px;
+  padding: 24px;
+  background: var(--fondo-superficie);
+  color: var(--bs-body-color);
+  &::backdrop {
+    background: #0009;
+  }
+  form {
+    display: grid;
+    gap: 16px;
+  }
+  h2 {
+    margin-bottom: 16px;
+  }
+}
+
+.dialog-close {
+  float: right;
+  margin-left: 12px;
+}
+
+.estado {
+  color: var(--color-acento);
+  &:empty {
+    display: none;
+  }
+}
+
+[hidden] {
+  display: none !important;
+}

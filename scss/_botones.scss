@@ -1,0 +1,29 @@
+@use 'valores';
+
+.btn {
+  --bs-btn-border-radius: 8px;
+  min-height: 50px;
+  padding: 12px;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 600;
+}
+
+.btn-primary {
+  --bs-btn-bg: #{valores.$marca};
+  --bs-btn-border-color: #{valores.$marca};
+  --bs-btn-color: #fafafa;
+  --bs-btn-hover-bg: #991b1b;
+  --bs-btn-hover-border-color: #991b1b;
+  --bs-btn-active-bg: #7f1d1d;
+  --bs-btn-active-border-color: #7f1d1d;
+}
+
+.boton-superficie {
+  --bs-btn-color: var(--bs-body-color);
+  --bs-btn-bg: var(--fondo-superficie);
+  --bs-btn-border-color: var(--bs-border-color);
+  --bs-btn-hover-color: var(--bs-body-color);
+  --bs-btn-hover-bg: var(--fondo-portada);
+  --bs-btn-hover-border-color: var(--color-acento);
+}

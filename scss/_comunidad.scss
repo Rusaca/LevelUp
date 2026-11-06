@@ -1,0 +1,129 @@
+@use 'valores';
+
+.acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0;
+  .btn {
+    min-width: 160px;
+  }
+}
+
+.filtros {
+  position: relative;
+  summary {
+    min-width: 120px !important;
+    list-style: none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  fieldset {
+    z-index: 2;
+    position: absolute;
+    top: 58px;
+    width: 270px;
+    padding: 20px;
+    border: 1px solid var(--bs-border-color);
+    border-radius: 12px;
+    background: var(--fondo-superficie);
+  }
+}
+
+.cuadricula-grupos {
+  --bs-gutter-x: 24px;
+  --bs-gutter-y: 32px;
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+}
+
+.acciones-grupo {
+  display: flex;
+  gap: 12px;
+  .btn-primary {
+    flex: 1;
+  }
+}
+
+.boton-me-gusta {
+  width: 48px;
+  height: 48px;
+  min-height: 48px;
+  padding: 11px;
+  flex-shrink: 0;
+  img {
+    display: block;
+  }
+  &[aria-pressed='true'] {
+    background: valores.$marca;
+    border-color: valores.$marca;
+  }
+}
+
+// El SVG de Figma se conserva sin modificar; una base oscura mantiene su contraste.
+[data-bs-theme='light'] .boton-me-gusta {
+  background: #18181b;
+  &[aria-pressed='true'] {
+    background: valores.$marca;
+  }
+}
+
+.tarjeta-grupo small {
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.tarjeta-grupo h2 {
+  font-size: 20px;
+  line-height: 28px;
+}
+
+.amistades {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 16px;
+  li {
+    padding: 12px;
+    border-radius: 8px;
+    background: var(--bs-body-bg);
+  }
+}
+
+.foro {
+  position: relative;
+  padding-right: 88px;
+  .boton-me-gusta {
+    position: absolute;
+    right: 24px;
+    top: 24px;
+  }
+  h2 {
+    font-size: 20px;
+    line-height: 28px;
+  }
+  .texto-secundario {
+    margin-top: -8px;
+  }
+}
+
+.acceso {
+  width: 520px;
+  max-width: 100%;
+  align-self: center;
+  padding: 40px;
+  h1 {
+    font-size: 28px;
+    line-height: 36px;
+    font-weight: 600;
+  }
+}
+
+.acceso form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}

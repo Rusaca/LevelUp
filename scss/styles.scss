@@ -1,0 +1,11 @@
+
+// Bootstrap se compila desde Sass antes de los estilos propios.
+@use 'bootstrap-local';
+@use 'general';
+@use 'navegacion';
+@use 'botones';
+@use 'inicio';
+@use 'formularios';
+@use 'comunidad';
+@use 'dialogos';
+@use 'adaptable';

@@ -1,0 +1,4 @@
+// Bootstrap 5.3 usa imports Sass internos. Se fija aquí el color de marca antes de cargarlo.
+@use 'valores';
+$primary: valores.$marca;
+@import 'bootstrap/scss/bootstrap';

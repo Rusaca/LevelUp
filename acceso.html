@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es" data-bs-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Level Up: encuentra tu equipo, conecta con amigos y comparte tus juegos favoritos.">
+  <title>Acceso y registro · Level Up</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/interfaz.js" defer></script>
+</head>
+
+<body>
+  <a href="#contenido-principal" class="enlace-salto btn btn-primary">Saltar al contenido</a>
+  <header class="cabecera">
+    <a class="marca" href="index.html" aria-label="Level Up, inicio"><img src="assets/logotipo-acceso.png"
+        alt="Level Up" width="222" height="74"></a>
+    <button class="btn boton-superficie boton-menu" type="button" aria-expanded="false"
+      aria-controls="menu-principal">Menú</button>
+    <nav class="menu-principal" id="menu-principal" aria-label="Navegación principal">
+      <ul>
+        <li><a class="btn boton-superficie" href="index.html">Inicio</a></li>
+        <li><a class="btn boton-superficie" href="grupos.html">Buscar grupos</a></li>
+        <li><a class="btn boton-superficie" href="social.html">Social</a></li>
+        <li><a class="btn boton-superficie" href="foros.html">Foros</a></li>
+        <li><a class="btn btn-primary" href="acceso.html" aria-current="page">Mi perfil</a></li>
+      </ul>
+      <button class="btn boton-superficie boton-tema" type="button" aria-pressed="false">Modo claro</button>
+    </nav>
+  </header>
+  <main class="pagina" id="contenido-principal" tabindex="-1">
+    <section class="tarjeta acceso" aria-labelledby="titulo-acceso">
+      <h1 id="titulo-acceso">Tu próxima partida te espera</h1>
+      <p class="texto-secundario">Iniciar sesión / Registrarse</p>
+      <form class="d-flex flex-column gap-3" id="formulario-acceso" novalidate>
+        <div id="campo-nombre" hidden><label class="form-label" for="nombre">Nombre</label><input class="form-control"
+            id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="name" maxlength="70"></div>
+        <div><label class="form-label" for="correo">Correo electrónico</label><input class="form-control" id="correo"
+            name="correo" type="email" placeholder="tu@email.com" autocomplete="email" required></div>
+        <div><label class="form-label" for="contrasena">Contraseña</label><input class="form-control" id="contrasena"
+            name="contrasena" type="password" placeholder="Mínimo 8 caracteres" autocomplete="current-password"
+            minlength="8" required></div>
+        <p class="mb-0" id="mensaje-acceso" aria-live="polite"></p>
+        <button class="btn btn-primary" type="submit" name="action" value="login">Iniciar sesión</button>
+        <button class="btn boton-superficie" type="submit" name="action" value="register">Registrarse</button>
+      </form>
+    </section>
+  </main>
+
+</body>
+
+</html>
