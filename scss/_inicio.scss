@@ -50,8 +50,8 @@
   gap: 16px;
   img {
     width: 352px;
-    height: 352px;
-    object-fit: cover;
+    height: auto;
+    display: block;
     max-width: 100%;
   }
   figcaption {
@@ -84,4 +84,26 @@
   font-size: 24px;
   line-height: 32px;
   font-weight: 600;
+}
+
+.multimedia {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 16px;
+  margin-top: 24px;
+  align-items: start;
+
+  video, audio {
+    width: 100%;
+    min-width: 0;
+  }
+
+  video {
+    height: auto;
+    border-radius: 12px;
+  }
+
+  @media (max-width: 767px) {
+    grid-template-columns: 1fr;
+  }
 }

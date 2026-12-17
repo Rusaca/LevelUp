@@ -6,15 +6,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Level Up: encuentra tu equipo, conecta con amigos y comparte tus juegos favoritos.">
   <title>Acceso y registro · Level Up</title>
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/interfaz.js" defer></script>
+  <link rel="icon" href="../src/media/level-up.webp" type="image/webp">
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/interfaz.js" defer></script>
 </head>
 
 <body>
   <a href="#contenido-principal" class="enlace-salto btn btn-primary">Saltar al contenido</a>
   <header class="cabecera">
-    <a class="marca" href="index.html" aria-label="Level Up, inicio"><img src="assets/logotipo-acceso.png"
-        alt="Level Up" width="222" height="74"></a>
+    <a class="marca" href="index.html" aria-label="Level Up, inicio">
+      <picture>
+        <source srcset="../src/media/level-up.webp" type="image/webp">
+        <img src="../assets/logotipo-acceso.png"
+        alt="Level Up" width="222" height="74">
+      </picture>
+    </a>
     <button class="btn boton-superficie boton-menu" type="button" aria-expanded="false"
       aria-controls="menu-principal">Menú</button>
     <nav class="menu-principal" id="menu-principal" aria-label="Navegación principal">

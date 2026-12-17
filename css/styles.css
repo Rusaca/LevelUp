@@ -12073,8 +12073,8 @@ a {
 }
 .ilustracion-portada img {
   width: 352px;
-  height: 352px;
-  object-fit: cover;
+  height: auto;
+  display: block;
   max-width: 100%;
 }
 .ilustracion-portada figcaption {
@@ -12106,6 +12106,27 @@ a {
   font-size: 24px;
   line-height: 32px;
   font-weight: 600;
+}
+
+.multimedia {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 16px;
+  margin-top: 24px;
+  align-items: start;
+}
+.multimedia video, .multimedia audio {
+  width: 100%;
+  min-width: 0;
+}
+.multimedia video {
+  height: auto;
+  border-radius: 12px;
+}
+@media (max-width: 767px) {
+  .multimedia {
+    grid-template-columns: 1fr;
+  }
 }
 
 .form-label {
@@ -12318,10 +12339,6 @@ dialog h2 {
   }
   .menu-principal ul {
     flex-wrap: wrap;
-  }
-  .ilustracion-portada img {
-    height: auto;
-    aspect-ratio: 1;
   }
 }
 @media (max-width: 767px) {

@@ -6,15 +6,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Level Up: encuentra tu equipo, conecta con amigos y comparte tus juegos favoritos.">
   <title>Inicio · Level Up</title>
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/interfaz.js" defer></script>
+  <link rel="icon" href="../src/media/level-up.webp" type="image/webp">
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/interfaz.js" defer></script>
 </head>
 
 <body class="inicio">
   <a href="#contenido-principal" class="enlace-salto btn btn-primary">Saltar al contenido</a>
   <header class="cabecera">
-    <a class="marca" href="index.html" aria-label="Level Up, inicio"><img src="assets/logotipo-inicio.png"
-        alt="Level Up" width="177" height="59"></a>
+    <a class="marca" href="index.html" aria-label="Level Up, inicio">
+      <picture>
+        <source srcset="../src/media/level-up.webp" type="image/webp">
+        <img src="../assets/logotipo-inicio.png"
+        alt="Level Up" width="177" height="59">
+      </picture>
+    </a>
     <button class="btn boton-superficie boton-menu" type="button" aria-expanded="false"
       aria-controls="menu-principal">Menú</button>
     <nav class="menu-principal" id="menu-principal" aria-label="Navegación principal">
@@ -37,7 +43,11 @@
       </header>
       <figure class="ilustracion-portada">
         <p class="etiqueta">TU PRÓXIMA PARTIDA EMPIEZA AQUÍ</p>
-        <img src="assets/mando-rojo-level-up.png" alt="Mando rojo" width="352" height="352">
+        <picture>
+          <source srcset="../src/media/mando.webp" type="image/webp">
+          <img src="../src/media/mando.jpg" alt="Mano sobre los botones de un mando de Xbox"
+            width="352" height="377" fetchpriority="high">
+        </picture>
         <figcaption>Juega. Conecta. Repite.</figcaption>
       </figure>
     </section>
@@ -56,6 +66,27 @@
         <h3>Encuentra y sigue hablando con amigos</h3><a class="btn boton-superficie" href="social.html">Ver mi
           comunidad</a>
       </article>
+    </section>
+    <section aria-labelledby="multimedia-title">
+      <h2 id="multimedia-title">Antes de la partida</h2>
+      <div class="multimedia">
+        <article class="tarjeta">
+          <h3 id="video-title">En acción</h3>
+          <video controls playsinline preload="metadata" width="1280" height="720" aria-labelledby="video-title">
+            <source src="../src/media/partida.mp4" type="video/mp4">
+            <a href="../src/media/partida.mp4">Descargar vídeo en MP4</a>
+          </video>
+          <p class="texto-secundario">Vídeo sin sonido.</p>
+        </article>
+        <article class="tarjeta">
+          <h3 id="audio-title">El sonido de PlayStation 2</h3>
+          <p>¿Recuerdas cómo sonaba la consola al encenderla?</p>
+          <audio controls preload="none" aria-labelledby="audio-title">
+            <source src="../src/media/inicio-ps2.mp3" type="audio/mpeg">
+            <a href="../src/media/inicio-ps2.mp3">Descargar audio en MP3</a>
+          </audio>
+        </article>
+      </div>
     </section>
   </main>
 
